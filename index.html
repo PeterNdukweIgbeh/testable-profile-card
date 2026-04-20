@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My Profile Card</h1>
+    </header>
+
+    <main>
+      <article data-testid="test-profile-card" class="card">
+        <figure>
+          <img
+            src="img/BISHOP.jpg"
+            alt="Portrait of Peter Ndukwe Igbeh"
+            width="720"
+            height="900"
+            data-testid="test-user-avatar"
+          />
+        </figure>
+        <h2 data-testid="test-user-name">
+          Peter <span class="nowrap">Ndukwe Igbeh</span>
+        </h2>
+        <p data-testid="test-user-bio">I Code Stuff.</p>
+        <p data-testid="test-user-time" id="time" aria-live="polite"></p>
+        <nav class="social-links" aria-label="Social links" data-testid="test-user-social-links">
+          <a
+            href="https://linkedin.com/in/peter-ndukwe-igbeh-4ab436349"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit LinkedIn profile"
+            data-testid="test-user-social-linkedin"
+            >LinkedIn</a
+          >
+          <a
+            href="https://github.com/PeterNdukweIgbeh"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit GitHub profile"
+            data-testid="test-user-social-github"
+            >GitHub</a
+          >
+        </nav>
+        <section class="hobbies" aria-label="Hobbies section">
+          <div>
+            <p>Hobbies</p>
+            <ul data-testid="test-user-hobbies">
+              <li>Code</li>
+              <li>Games</li>
+              <li>Football</li>
+              <li>Music</li>
+            </ul>
+          </div>
+        </section>
+        <section class="dislikes" aria-label="Dislikes section">
+          <div>
+            <p>Dislikes</p>
+            <ul data-testid="test-user-dislikes">
+              <li>Junks</li>
+              <li>Carbonated Drinks</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>&copy; HNG</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
